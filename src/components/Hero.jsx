@@ -82,7 +82,7 @@ const Hero = () => {
   
   const codeLines = [
     { text: 'const developer = {' },
-    { text: '  name: "Nookala Manikanta",' },
+    { text: '  name: "Varsha Naradasu",' },
     { text: '  role: "Full Stack Developer",' },
     { text: '  location: "India",' },
     { text: '  skills: {' },
@@ -184,7 +184,7 @@ const Hero = () => {
           
           <h1 className="hero-title">
             Hi, I'm<br />
-            <span className="gradient-text">MANIKANTA</span>
+            <span className="gradient-text">Varsha Naradasu</span>
           </h1>
           
           <h2 className="hero-subtitle">
@@ -193,7 +193,7 @@ const Hero = () => {
           
           <p className="hero-description">
             Passionate about building robust web applications with
-            modern technologies. Recently completed Full Stack Web Development
+            modern technologies. Currently pursuing Full Stack Web Development
             training with internship at SureTrust ProED.
           </p>
           

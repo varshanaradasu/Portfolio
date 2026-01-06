@@ -9,7 +9,7 @@ const Footer = () => {
       <div className="footer-container">
         <div className="footer-content">
           <div className="footer-brand">
-            <h3>NOOKALA MANIKANTA</h3>
+            <h3>Varsha Naradasu</h3>
             <p>MERN Stack Developer</p>
           </div>
           
@@ -24,7 +24,7 @@ const Footer = () => {
         
         <div className="footer-bottom">
           <p>
-            © {currentYear} Nookala Manikanta. Made with <Heart size={16} fill="currentColor" /> using React
+            © {currentYear} Varsha Naradasu. Made with <Heart size={16} fill="currentColor" /> using React
           </p>
         </div>
       </div>

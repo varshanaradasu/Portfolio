@@ -5,6 +5,7 @@ import project2Image from "../assets/project2.png";
 import project3Image from "../assets/project3.png";
 import project4Image from "../assets/project4.png";
 import project5Image from "../assets/project5.png";
+import project6Image from "../assets/project6.png";
 import "./Projects.css";
 import { useState } from "react";
 
@@ -17,23 +18,60 @@ const Projects = () => {
   const featuredProjects = [
     {
       id: 1,
-      title: "SSE Discipline",
+      title: "Resume Builder",
       description:
-        "Built an interactive admin dashboard for real-time monitoring of complaints, student logs, and analytics. Integrated authentication and authorization with NextAuth.js and JWT for secure multi-role access.",
-      image: project2Image,
-      tags: ['React', 'Next.js', 'NeonDB', 'Prisma','Tailwind CSS'],
-      github: "#",
-      demo: "https://ssesms.vercel.app", // provide demo link if you have
+        "A full-stack resume builder with real-time preview, PDF export, and user authentication. Includes editable sections for experience, skills, and education. Responsive UI built using MongoDB, Express.js, React, and Node.js",
+      image: project1Image,
+      tags: ['React.js', 'Node.js', 'MongoDB', 'Express.js', 'HTML/CSS', 'JavaScript'],
+      github: "https://github.com/varshanaradasu/ResumeBuilder",
+      demo: "https://resumebuilder4042.vercel.app/",
     },
     {
       id: 2,
-      title: "Let's Connect",
-      description:"A real-time chat application with direct messaging, group chats, friend requests, and live updates using Socket.io. Frontend built with React and backend powered by Node.js, Express, and MongoDB.",
-      image: project1Image,
-      tags: ["React", "NodeJs", "ExpressJs", "MongoDB", "Socket.io", "JavaScript"],
+      title: "Smart College Notice Board Communication Portal",
+      description: "Developed a centralized campus communication portal enabling admins, faculty, and students to share and receive notices in real time. Implemented role-based dashboards, scheduled notices, live updates using Socket.io, and a searchable notice archive.",
+      image: project5Image,
+      tags: ['React.js', 'Node.js', 'MongoDB', 'Express.js', 'HTML/CSS', 'JavaScript'],
       github: "#",
-      demo: "https://chat-frontend-rouge-beta.vercel.app",
+      demo: "https://scnbcp-frontend.onrender.com/",
     },
+    {
+      id: 3,
+      title: " Blogging & Content Publishing Platform",
+      description: "A blogging platform where users can write, edit, and publish articles with image support. Includes JWT authentication, role-based access, rich text editor, and user dashboards. Features post analytics and optimized CRUD operations for smooth performance.",
+      image: project6Image,
+      tags: ['React.js', 'Node.js', 'MongoDB', 'Express.js', 'HTML/CSS', 'JavaScript'],
+      github: "#",
+      demo: "https://blogging-and-content-publishing-client.onrender.com/",
+    },
+    {
+      id: 4,
+      title: "Project Allocation System",
+      description: "A system that auto-assigns projects to employees based on skill ratings. Includes admin dashboard, employee portal, and real-time allocation tracking. Built using Flask, MySQL, HTML, CSS, and JavaScript.",
+      image: project3Image,
+      tags: ["Python-Flask", "MySQL", "HTML/CSS", "JavaScript"],
+      github: "https://github.com/varshanaradasu/Project-Allocation-System",
+      demo: "#",
+    },
+    {
+      id: 5,
+      title: " MediConnect",
+      description: "A hospital management system with modules for patients, doctors, appointments, and records. Includes secure authentication and a clean, responsive interface. Built using Flask, SQLite, HTML, CSS, and JavaScript.",
+      image: project4Image,
+      tags: ["Python-Flask", "MySQL", "HTML/CSS", "JavaScript"],
+      github: "https://github.com/varshanaradasu/MediConnect",
+      demo: "#",
+    },
+    {
+      id: 6,
+      title: "Recipe Finder",
+      description: "A responsive web app that fetches real-time recipes based on ingredients or dish names. Displays ingredients, steps, and images for easy cooking guidance. Built using HTML, CSS, and JavaScript.",
+      image: project2Image,
+      tags: ["HTML/CSS", "JavaScript", "APIs"],
+      github: "https://varshanaradasu.github.io/Recipe-Finder/",
+      demo: "https://varshanaradasu.github.io/Recipe-Finder/",
+    },
+
   ];
 
   const allProjects = [
@@ -124,21 +162,19 @@ const Projects = () => {
       <div className="projects-container">
         <div
           ref={headerRef}
-          className={`section-header scroll-animate ${
-            headerVisible ? "visible" : ""
-          }`}
+          className={`section-header scroll-animate ${headerVisible ? "visible" : ""
+            }`}
         >
           <h2 className="section-title">Featured Projects</h2>
           <p className="section-subtitle">
-            Showcasing my best work in full-stack development
+            Showcasing my best work.
           </p>
         </div>
 
         <div
           ref={gridRef}
-          className={`projects-grid scroll-animate ${
-            gridVisible ? "visible" : ""
-          }`}
+          className={`projects-grid scroll-animate ${gridVisible ? "visible" : ""
+            }`}
         >
           {(showAllProjects ? allProjects : featuredProjects).map(
             (project, index) => renderProjectCard(project, index)

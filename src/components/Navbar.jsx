@@ -25,7 +25,7 @@ const Navbar = () => {
   return (
     <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
       <div className="navbar-container">
-        <div className={`navbar-logo ${showLogo ? 'visible' : 'hidden'}`}>MANIKANTA</div>
+        <div className={`navbar-logo ${showLogo ? 'visible' : 'hidden'}`}>VARSHA NARADASU</div>
         <ul className="navbar-menu">
           <li><a onClick={() => scrollToSection('home')}>Home</a></li>
           <li><a onClick={() => scrollToSection('projects')}>Projects</a></li>

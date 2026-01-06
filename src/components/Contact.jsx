@@ -7,7 +7,7 @@ const Contact = () => {
   const [headerRef, headerVisible] = useScrollAnimation();
   const [infoRef, infoVisible] = useScrollAnimation();
   const [formRef, formVisible] = useScrollAnimation();
-  
+
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -24,27 +24,35 @@ const Contact = () => {
   const apiBase = import.meta.env.VITE_API_URL;
   const handleSubmit = async (e) => {
     e.preventDefault();
-    
-    try {
-      const res = await fetch(`${apiBase}/api/contact`, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(formData),
+    setTimeout(() => {
+      alert("Message sent successfully!");
+      setFormData({
+        name: "",
+        email: "",
+        message: "",
       });
-
-      if (res.ok) {
-        alert("Message sent successfully!");
-        setFormData({ name: "", email: "", message: "" });
-      } else {
-        alert("Failed to send message");
-      }
-    } catch (error) {
-      console.error("Error:", error);
-      alert("Server error");
-    }
+    }, 500);
   };
+  //   try {
+  //     const res = await fetch(`${apiBase}/api/contact`, {
+  //       method: "POST",
+  //       headers: {
+  //         "Content-Type": "application/json",
+  //       },
+  //       body: JSON.stringify(formData),
+  //     });
+
+  //     if (res.ok) {
+  //       alert("Message sent successfully!");
+  //       setFormData({ name: "", email: "", message: "" });
+  //     } else {
+  //       alert("Failed to send message");
+  //     }
+  //   } catch (error) {
+  //     console.error("Error:", error);
+  //     alert("Server error");
+  //   }
+  // };
 
   return (
     <section id="contact" className="contact">
@@ -53,7 +61,7 @@ const Contact = () => {
           <h2 className="section-title">Get In Touch - Let's Connect</h2>
           <p className="section-subtitle">Have a project in mind? Let's discuss how we can work together</p>
         </div>
-        
+
         <div className="contact-content">
           <div ref={infoRef} className={`contact-info scroll-animate-left ${infoVisible ? 'visible' : ''}`}>
             <div className="contact-intro">
@@ -64,7 +72,7 @@ const Contact = () => {
                 or just a friendly chat!
               </p>
             </div>
-            
+
             <div className="contact-methods">
               <div className="contact-method">
                 <div className="method-icon">
@@ -72,20 +80,20 @@ const Contact = () => {
                 </div>
                 <div className="method-info">
                   <h4>Email</h4>
-                  <a href="mailto:nmanikanta792143@gmail.com">nmanikanta792143@gmail.com</a>
+                  <a href="mailto:varshanaradasu2006@gmail.com">varshanaradasu2006@gmail.com</a>
                 </div>
               </div>
-              
+
               <div className="contact-method">
                 <div className="method-icon">
                   <MapPin size={24} />
                 </div>
                 <div className="method-info">
                   <h4>Location</h4>
-                  <p>Nandyal, India</p>
+                  <p>Guntur, India</p>
                 </div>
               </div>
-              
+
               <div className="contact-method">
                 <div className="method-icon">
                   <Linkedin size={24} />
@@ -96,28 +104,28 @@ const Contact = () => {
                 </div>
               </div>
             </div>
-            
+
             <div className="social-links">
               <h4>Connect with me</h4>
               <div className="social-icons">
-                <a href="https://github.com/manikanta-n071105" target="_blank" rel="noopener noreferrer" className="social-icon">
+                <a href="https://github.com/varshanaradasu" target="_blank" rel="noopener noreferrer" className="social-icon">
                   <Github size={24} />
                 </a>
-                <a href="https://www.linkedin.com/in/nmanikanta051105" target="_blank" rel="noopener noreferrer" className="social-icon">
+                <a href="https://www.linkedin.com/in/varsha-naradasu" target="_blank" rel="noopener noreferrer" className="social-icon">
                   <Linkedin size={24} />
                 </a>
-                <a href="mailto:nmanikanta792143@gmail.com" className="social-icon">
+                <a href="mailto:varshanaradasu2006@gmail.com" className="social-icon">
                   <Mail size={24} />
                 </a>
               </div>
             </div>
-            
+
             <div className="location-badge">
               <span>📍</span>
-              <span>Currently at Nandyal, India</span>
+              <span>Currently at Guntur, India</span>
             </div>
           </div>
-          
+
           <div ref={formRef} className={`contact-form-container scroll-animate-right ${formVisible ? 'visible' : ''}`}>
             <form className="contact-form" onSubmit={handleSubmit}>
               <div className="form-group">
@@ -132,7 +140,7 @@ const Contact = () => {
                   required
                 />
               </div>
-              
+
               <div className="form-group">
                 <label htmlFor="email">Your Email</label>
                 <input
@@ -145,7 +153,7 @@ const Contact = () => {
                   required
                 />
               </div>
-              
+
               <div className="form-group">
                 <label htmlFor="message">Your Message</label>
                 <textarea
@@ -158,7 +166,7 @@ const Contact = () => {
                   required
                 ></textarea>
               </div>
-              
+
               <button type="submit" className="submit-btn">
                 <span>Send Message</span>
                 <Send size={20} />

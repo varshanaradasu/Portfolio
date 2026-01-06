@@ -10,10 +10,10 @@ const Experience = () => {
     {
       role: "Full Stack Web Developer Intern",
       company: "Sure Trust ProED",
-      period: "August 2025 - Present",
+      period: "October 2025 - Present",
       location: "Puttaparthi, India",
       description:
-        "Completed intensive Full Stack Web Development training program with hands-on internship experience. Built multiple real-world projects using NodeJs, ExpressJs, and React. Gained expertise in developing RESTful APIs, database management, and modern web application architecture.",
+        "Currently pursuing an intensive Full Stack Web Development training program with hands-on internship experience. Actively building real-world projects using Node.js, Express.js, and React, while developing expertise in RESTful APIs, database management, and modern web application architecture.",
       skills: [
         "Node.js",
         "Express.js",
@@ -75,9 +75,8 @@ const Experience = () => {
       <div className="experience-container">
         <div
           ref={headerRef}
-          className={`section-header scroll-animate ${
-            headerVisible ? "visible" : ""
-          }`}
+          className={`section-header scroll-animate ${headerVisible ? "visible" : ""
+            }`}
         >
           <h2 className="section-title">Training & Experience</h2>
           <p className="section-subtitle">
@@ -88,9 +87,8 @@ const Experience = () => {
         <div className="experience-content">
           <div
             ref={timelineRef}
-            className={`experience-timeline scroll-animate-left ${
-              timelineVisible ? "visible" : ""
-            }`}
+            className={`experience-timeline scroll-animate-left ${timelineVisible ? "visible" : ""
+              }`}
           >
             {experiences.map((exp, index) => (
               <div key={index} className="experience-item">
@@ -131,9 +129,8 @@ const Experience = () => {
 
           <div
             ref={visualRef}
-            className={`experience-visual scroll-animate-right ${
-              visualVisible ? "visible" : ""
-            }`}
+            className={`experience-visual scroll-animate-right ${visualVisible ? "visible" : ""
+              }`}
           >
             <div className="tech-showcase">
               <h3 className="tech-title">Technologies I Work With</h3>
